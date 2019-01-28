@@ -1,6 +1,6 @@
 Welcome to the onearmy wiki. We are currently using this space to provide incoming contributors more of an overview of technology that has already been discussed, and support those looking to make positive contribution to the community.
 
-If there is something not mentioned here or that you strongly disagree with, feel free to raise an issue on github prefixed with `Tech Stack`.
+If there is something not mentioned here or that you strongly disagree with, feel free to raise an issue on github prefixed with `Tech Stack`, or in the slack v4-website-dev channel.
 
 As a reminder, we really do want to be as open as possible to those who want to contribute however we also need to get a platform made and struggle to maintain too many ongoing discussions. As such we request you:
 
