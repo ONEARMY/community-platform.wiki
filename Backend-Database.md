@@ -1,1 +1,5 @@
-Firebase has been the backend of choice since the start of dev as it enabled us to get up and moving very quickly. Firestore is their preferred database (realtime more expensive/less flexible unless streaming large numbers of records).
+Firebase has been the backend of choice since the start of dev as it enabled us to get up and moving very quickly. Firestore is their preferred database (realtime more expensive/less flexible unless streaming large numbers of records). More discussion on this on the v4-website-dev slack channel (December 28th 2018)
+
+We want to avoid being locked into this ecosystem forever, and so will plan to implement our own permissions microservice to handle who can access what in the database (instead of using firebase permissions) - this was discussed on slack
+
+We have had interest from a community member to implement a separate graph database which in the future could link to a recommendations system.
