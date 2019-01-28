@@ -1,0 +1,1 @@
+Firebase has been the backend of choice since the start of dev as it enabled us to get up and moving very quickly. Firestore is their preferred database (realtime more expensive/less flexible unless streaming large numbers of records).
