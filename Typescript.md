@@ -7,3 +7,18 @@ The initial project was setup with typescript and a fairly strict/opinionated se
 3. The project is still open to people who would prefer not to use it. To understand the disadvantages type 'why not typescript' into google. You will see various jsx files throughout the project. 
 
 4. When using typescript try to implement well, avoid `any` types where not necessary. If you are confused with terminology, best practice or use then the default contact person should be `@chrismclarke` who would be happy to help you.
+
+## Troubleshooting
+Note, if you are using vscode and are having eslint issues (because a few files use js), you will want to enable the following user settings:
+```
+"eslint.options": {
+    "parserOptions": {
+      "ecmaVersion": 6,
+      "sourceType": "module",
+      "ecmaFeatures": {
+        "jsx": true,
+        "modules": true
+      }
+    }
+  }
+```
