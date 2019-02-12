@@ -1,0 +1,3 @@
+The platform was originally built on top of create-react-app. Quite quickly we felt the need to eject in order to add a custom loader to support scss (since deprecated in favour of styled-components). Whilst this gives a lot more flexibility it also makes it much harder to apply major version updates to react. 
+
+Currently enzyme testing requires a custom config, and so we will be sticking with an ejected app and manually updating as required.
