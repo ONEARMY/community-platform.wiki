@@ -6,4 +6,7 @@ We are aware that we have a strong international community, who communicate in m
 
 3. A minimum viable solution would probably consist of a core set of buttons and messages that are translated and maintained for the 2-3 most requested languages from the community, with an open system put in place for anybody who would like to provide additional languages.
 
-Doing any of these things only really makes sense once the platform is a bit more stable however, and so for now is on hold (so as not to derail core development). I would hope that this could be addressed again around time of launch, and in the meantime we are happy for suggestions of good ways we can do this in a manageable way. 
+Doing any of these things only really makes sense once the platform is a bit more stable however, and so for now is on hold (so as not to derail core development). Feel free to read and/or add comments to the thread at:
+https://github.com/OneArmyWorld/onearmy/issues/45
+
+This thread will likely be reopened at a time when better placed to implement.
