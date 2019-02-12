@@ -8,7 +8,7 @@ The initial project was setup with typescript and a fairly strict/opinionated se
 
 4. When using typescript try to implement well, avoid `any` types where not necessary. If you are confused with terminology, best practice or use then the default contact person should be `@chrismclarke` who would be happy to help you.
 
-## Troubleshooting
+## Troubleshooting ESLint
 Note, if you are using vscode and are having eslint issues (because a few files use js), you will want to enable the following user settings:
 ```
 "eslint.options": {
