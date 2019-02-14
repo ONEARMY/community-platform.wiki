@@ -1,4 +1,4 @@
-As a quickly-evolving, open project you may think that security might not feature high on our priority list. This is not the case. We are acutely aware of the data, security and privacy concerns within our community, and will endeavour to ensure that is not breached in any way.
+As a quickly-evolving, open project you may think that security might not feature high on our priority list. This is not the case. We are aware of the data, security and privacy concerns within our community, and are making an active effort to make sure we also do our part.
 
 To keep the platform easy to work on for developers, we essentially have two entirely separate projects in place:
 
