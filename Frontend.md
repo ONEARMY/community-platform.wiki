@@ -16,9 +16,17 @@ You may fell on [Material UI](https://material-ui.com/) components here and ther
 You can find all the basic stateless components in `src/components` and some more complex & statefull components in `src/pages/common`.
 
 ### Containers
+Path : `src/components/Layout`
 
+Available containers :
+* PageContainer
+* BoxContainer
+* FlexContainer
+Use them to wrap the content depending on your need.
 
 ### Button
+Path : `src/components/Button`
+
 Basic button with variant outline :
 ```js
 <Button variant="outline">button text</Button>
@@ -29,4 +37,20 @@ You can add an icon to the button by using the `icon` props :
   button text
 </Button>
 ```
-* quickly describe basic components and how to use them (containers/buttons/icons)
+
+### Icons
+Path : `src/components/Icons`
+
+We use [react-icons](https://react-icons.netlify.com/#/) lightweight library to provide icons. We may need a custom implementation in the futur but for now it's enough.
+How to use :
+```js
+<Icon glyph={'your-icon-name'} />
+```
+To add a new icon : 
+* check the one you need in the list https://react-icons.netlify.com/#/icons/md
+* Import it in the `Icons` component from react-icons like so
+```js
+import { MdFileDownload } from 'react-icons/md'
+```
+* Add a case for the imported icon to the `Glyph` const.
+Then you'll be able to use the new icon anywere in the project by importing the `Icons` component and use it as described above.
