@@ -22,6 +22,7 @@ Available containers :
 * PageContainer
 * BoxContainer
 * FlexContainer
+
 Use them to wrap the content depending on your need.
 
 ### Button
