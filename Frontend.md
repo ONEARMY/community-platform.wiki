@@ -1,6 +1,6 @@
-## Environnement & code style
+## Environement & code style
 OneArmy frontend is based on [React framework](https://reactjs.org/) and [Typescript](https://www.typescriptlang.org/).
-We use [Yarn](https://yarnpkg.com/en/) to manage the project dependencies.
+We use [Mobx](https://mobx.js.org/index.html) for state management.
 
 ## Styling
 For styling we use the popular _CSS in JS_ library [styled-components](https://www.styled-components.com/).
