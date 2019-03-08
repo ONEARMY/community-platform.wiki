@@ -4,5 +4,5 @@ We have discussed the likes of serverless and aws lambda and are open to using o
 
 So far all of the functions have been written in a node environment, we are not opposed to other languages (and many in the community have experience of python, php etc.) however additional considerations will need to be given for the best way to support the required servers.
 
-_Update March 2019 - OpenWhisk_  
+**Update March 2019 - OpenWhisk**   
 Strong case put forward in the community for why openWhisk might be a good option to consider (+1s for open source and language support)
