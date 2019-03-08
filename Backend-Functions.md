@@ -6,3 +6,4 @@ So far all of the functions have been written in a node environment, we are not 
 
 **Update March 2019 - OpenWhisk**   
 Strong case put forward in the community for why openWhisk might be a good option to consider (+1s for open source and language support)
+Here's a nice roundup of some options/architectures: https://winderresearch.com/a-comparison-of-serverless-frameworks-for-kubernetes-openfaas-openwhisk-fission-kubeless-and-more/
