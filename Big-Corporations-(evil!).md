@@ -29,3 +29,6 @@ Far more than you've given credit for. To address some of the issues above:
 
 >5. There will always be more that can be done... but at what cost?
 This is just the start of how we're already building a site that is considerably more environmentally friendly than most (it might have been nice to check before having the planning meeting!). Yes we could add a second image resize function to send 50% smaller images on phones, setup our own solar-powered servers, streamline all javascript files to remove any space and we may find ourselves saving an extra 20-30%, although if we focus on getting the big things right this turns into a pretty insignificant saving in terms of actual size/cost
+
+**Update - 11th March 2019 - Dat Protocol**   
+One potential method for decentralisation via dat protocol has been discussed in issue [#374](https://github.com/OneArmyWorld/onearmy/issues/374)
