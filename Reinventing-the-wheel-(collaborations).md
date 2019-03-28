@@ -5,5 +5,5 @@ Since then we've had lots of people reach out to share similar ideas, projects a
 Here is a list of a few projects that we have come into contact with, if you have more you would like to add to the list then just get in touch:
 
 - [Loomio.org](https://www.loomio.org) (comment on youtube)
-- [Wechange.de](https://wechange.de) & [Kartevonmorgen](https://kartevonmorgen.org) (issue #426 in github)
+- [Wechange.de](https://wechange.de) & [Kartevonmorgen](https://kartevonmorgen.org) (issue [#426](https://github.com/OneArmyWorld/onearmy/issues/426) on github)
 - [Unitedhubs.com](https://www.unitedhubs.com/) (direct contact on slack)
