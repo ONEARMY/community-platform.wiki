@@ -8,3 +8,4 @@ Here is a list of a few projects that we have come into contact with, if you hav
 - [Wechange.de](https://wechange.de) & [Kartevonmorgen](https://kartevonmorgen.org) (issue [#426](https://github.com/OneArmyWorld/onearmy/issues/426) on github)
 - [Unitedhubs.com](https://www.unitedhubs.com/) (direct contact on slack)
 - [Liferay](https://www.liferay.com/) (comment on youtube)
+- [https://www.communecter.org/](https://www.communecter.org/) (video meeting)
