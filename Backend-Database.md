@@ -3,3 +3,6 @@ Firebase has been the backend of choice since the start of dev as it enabled us 
 We want to avoid being locked into this ecosystem forever, and so will plan to implement our own permissions microservice to handle who can access what in the database (instead of using firebase permissions) - this was discussed on slack
 
 We have had interest from a community member to implement a separate graph database which in the future could link to a recommendations system.
+
+A discussion has been started around this topic here:
+https://github.com/OneArmyWorld/onearmy/issues/429
