@@ -6,3 +6,5 @@ We have had interest from a community member to implement a separate graph datab
 
 A discussion has been started around this topic here:
 https://github.com/OneArmyWorld/onearmy/issues/429
+
+Current suggestion from Chris would be possibly to focus on a middle layer such as prisma, which could then be attached to either mongodb, mysql or postgresql dbs and provide a graphql interface
