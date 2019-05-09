@@ -3,7 +3,7 @@ When code is added to the repo there are various processes, most of which are au
 See the image below for an overview
 
 ![Deploy Process Image](https://i.ibb.co/sCCn58y/Deploy-Process.png)
-[Download Image](https://i.ibb.co/sCCn58y/Deploy-Process.png)
+[View Large Image](https://ibb.co/C66gJRh)
 
 Details
 
