@@ -7,6 +7,7 @@ A few links for starting points include:
 [Keycloak](https://www.keycloak.org/)   
 [Gluu](https://www.gluu.org/)   
 [Ory](https://www.ory.sh/)   
+[Auth0](https://auth0.com/)
 
 An example of a platform that does what we are aiming for is:   
 [Fairkom](fairkom.eu)
