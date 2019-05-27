@@ -13,3 +13,7 @@ An example of a platform that does what we are aiming for is:
 [Fairkom](fairkom.eu)
 
 A possible tutorial using Ory can also be found [here](https://www.ory.sh/run-oauth2-server-open-source-api-security/)
+
+An interesting implementation is Patreon, who don't centralise auth but allow 'connecting' to pull certain info:
+https://www.patreon.com/apps/featured
+https://www.patreon.com/portal/start/oauth-explained
