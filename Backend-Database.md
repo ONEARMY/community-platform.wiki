@@ -1,7 +1,7 @@
-## Update - 2019-07-12
+### Update - 2019-07-12
 Dexie has now been added to the project as a simple wrapper around local indexeddb. This provides an additional way to save data offline beyond firestore's own offline sync. It is currently used with the map module to bypass firestore when initially retrieving the list of all map pins, instead pulling from a different api endpoint, caching locally and subscribing to updates.
 
-## Main
+# Main
 Firebase has been the backend of choice since the start of dev as it enabled us to get up and moving very quickly. Firestore is their preferred database (realtime more expensive/less flexible unless streaming large numbers of records). More discussion on this on the v4-website-dev slack channel (December 28th 2018)
 
 We want to avoid being locked into this ecosystem forever, and so will plan to implement our own permissions microservice to handle who can access what in the database (instead of using firebase permissions) - this was discussed on slack
