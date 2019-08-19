@@ -1,3 +1,10 @@
+### Update - 2019-08-19
+A number of changes are planned, additional documentation required to include:
+- Endpoints - what they are, how to use them, and how to add more
+- Clients - what they are, how to use them, and how to add more
+- Schema, indexes and version control
+- Data CRUD API and default flow patterns
+
 ### Update - 2019-07-12
 Dexie has now been added to the project as a simple wrapper around local indexeddb. This provides an additional way to save data offline beyond firestore's own offline sync. It is currently used with the map module to bypass firestore when initially retrieving the list of all map pins, instead pulling from a different api endpoint, caching locally and subscribing to updates.
 
