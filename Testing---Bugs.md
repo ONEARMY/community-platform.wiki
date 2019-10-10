@@ -15,5 +15,5 @@ The typical workflow for fixing a bug:
 
 - On the dashboard, start the bug tests by clicking onto `bug.spec.ts`. You will see no test found because all bug tests are skipped by default. 
 Open the `bug.spec.ts` file with a text editor, find your bug with its github issue ID and replace `it.skip` with `it`.
-Come back to Cypress dashboard and see how the bug is reproduce.
+Come back to Cypress dashboard and see how the bug is reproduced.
 For example: `it.skip('[636]', ...` => `it('[636]', ()...`
