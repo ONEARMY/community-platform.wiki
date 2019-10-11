@@ -4,8 +4,8 @@ and contributors. Contributors need [a very basic understanding about Cypress](h
 
 The typical workflow for fixing a bug:
 
-- Create your own branch off the branch **bugs**
-`$ git checkout -b your_branch bugs`
+- Create your own branch off the branch **master**
+`$ git checkout -b your_branch master`
 
 - Start the app in the testing environment. If you haven't installed any dependency for the app yet, please run `yarn` before proceeding
 `$ yarn start:ci`
