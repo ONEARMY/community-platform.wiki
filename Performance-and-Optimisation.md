@@ -7,6 +7,8 @@ React has different tools to control how often a component render/re-renders, ho
 - When developing with MobX try to follow the advice as outlined here: https://mobx.js.org/best/react-performance.html
 - When developing new components/features try to roughly benchmark renders using `console.count` within the render function. Make optimisations to reduce as recommended here: https://reactjs.org/docs/optimizing-performance.html
 
+Additional article: https://medium.com/workday-engineering/react-performance-and-mobx-b038085ecb72
+
 ## Forms
 One of the easiest sources of inefficiency is from forms created with `react-final-form`. A couple of specific tips:
 - If using validation, always include a `validateFields` prop as this specifies how often the validation check should be run, and by default it is on any change to any other field. simply specifying `validateFields={[]}` will ensure validation only occurs when the field itself is changed. See: https://final-form.org/docs/react-final-form/types/FieldProps#validatefields
