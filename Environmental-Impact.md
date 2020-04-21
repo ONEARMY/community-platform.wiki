@@ -4,10 +4,10 @@ The amount of bandwidth the platform uses depends on 2 main factors:
 1. Have you visited it before?
 2. Have you visited it recently?
 
-The bandwidth transfer consists of
-a) Core platform
-b) Database sync
-c) Rendered content
+The bandwidth transfer consists of   
+- Core platform   
+- Database sync   
+- Rendered content
 
 Tools in place to reduce bandwidth
 - locally cached database (only syncs with server when new info available)
@@ -16,18 +16,25 @@ Tools in place to reduce bandwidth
 - on-the-fly image caching via service worker
 
 As a worst-case scenario, a new user visiting the site automatically lands on the howto page and downloads:
+```
 - Full platform (for all pages) ~ 1MB
 - Full database (for all pages) ~ 1KB
 - Full list of rendered howtos ~ 9MB
-Total ~ 10MB
+  Total ~ 10MB
+```
 
-Whilst browsing the site the user will download the following
+![Example first visit page weight](https://i.ibb.co/G3NFsDQ/Picture1.png)
+
+Whilst browsing the site the user will download the following:
+```
 - Profile content on demand (images cached on the fly)
 - Howto rendered content on first open  (cached on the fly)
 - Map tiles on first open (cached on the fly)
 - Academy pages on every open (not cached, is an iframe)
+```
 So this will vary from 0 to a couple MBs depending on how much they look at
 Total ~1MB
+![Page weight on revisit](https://i.ibb.co/nb2MVtg/Picture2.png)
 
 Returning to the site some days/weeks later the user will download:
 - Core platform updates (released monthly, full 1MB again)
