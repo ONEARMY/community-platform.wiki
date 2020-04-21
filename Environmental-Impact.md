@@ -1,3 +1,48 @@
+# Environmental Impact
+## Understanding website weight
+The amount of bandwidth the platform uses depends on 2 main factors:
+1. Have you visited it before?
+2. Have you visited it recently?
+
+The bandwidth transfer consists of
+a) Core platform
+b) Database sync
+c) Rendered content
+
+Tools in place to reduce bandwidth
+- locally cached database (only syncs with server when new info available)
+- server-compressed images (resizes all images to have max 1200px width ~ 50kb)
+- core platform pre-cache via service worker
+- on-the-fly image caching via service worker
+
+As a worst-case scenario, a new user visiting the site automatically lands on the howto page and downloads:
+- Full platform (for all pages) ~ 1MB
+- Full database (for all pages) ~ 1KB
+- Full list of rendered howtos ~ 9MB
+Total ~ 10MB
+
+Whilst browsing the site the user will download the following
+- Profile content on demand (images cached on the fly)
+- Howto rendered content on first open  (cached on the fly)
+- Map tiles on first open (cached on the fly)
+- Academy pages on every open (not cached, is an iframe)
+So this will vary from 0 to a couple MBs depending on how much they look at
+Total ~1MB
+
+Returning to the site some days/weeks later the user will download:
+- Core platform updates (released monthly, full 1MB again)
+- New howtos
+- New content for pages visited (if not previously visited)
+This again should remain pretty small in page weight.
+Total ~2MB
+
+## Monitoring webpage weight
+The easiest way to do this is open devtools (F12) and swap to the network tab. As you browse you will see the number of MBs **transferred**. Do not confuse this with the resources size, as that includes cached resources also.
+
+
+***
+
+## Legacy Docs
 Most of this is covered in the 'Big Corporations' discussion, however a few points for the site we are building are:
 
 1. We want to be advanced in terms of lessening the environmental impact of the platform we produce.
@@ -10,3 +55,5 @@ Most of this is covered in the 'Big Corporations' discussion, however a few poin
 ![image](https://i.ibb.co/3BZQ8g1/Picture1.png)
 
 This discussion took place on slack v4-website-dev on January 17th 2019
+
+
