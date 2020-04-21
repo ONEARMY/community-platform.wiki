@@ -44,9 +44,12 @@ Returning to the site some days/weeks later the user will download:
 Total ~2MB
 ```
 
-## Monitoring webpage weight
+### Monitoring webpage weight
 The easiest way to do this is open devtools (F12) and swap to the network tab. As you browse you will see the number of MBs **transferred**. Do not confuse this with the resources size, as that includes cached resources also.
 
+## Plans to reduce
+There are various issues and places this has been discussed, the most up-to-date information can likely be found within issues tagged `global good`   
+https://github.com/ONEARMY/community-platform/labels/Global%20Good%20%F0%9F%8C%8D   
 
 ***
 
