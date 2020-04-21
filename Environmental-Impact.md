@@ -31,17 +31,18 @@ Whilst browsing the site the user will download the following:
 - Howto rendered content on first open  (cached on the fly)
 - Map tiles on first open (cached on the fly)
 - Academy pages on every open (not cached, is an iframe)
-```
-So this will vary from 0 to a couple MBs depending on how much they look at
 Total ~1MB
+```
+
 ![Page weight on revisit](https://i.ibb.co/nb2MVtg/Picture2.png)
 
 Returning to the site some days/weeks later the user will download:
+```
 - Core platform updates (released monthly, full 1MB again)
 - New howtos
 - New content for pages visited (if not previously visited)
-This again should remain pretty small in page weight.
 Total ~2MB
+```
 
 ## Monitoring webpage weight
 The easiest way to do this is open devtools (F12) and swap to the network tab. As you browse you will see the number of MBs **transferred**. Do not confuse this with the resources size, as that includes cached resources also.
