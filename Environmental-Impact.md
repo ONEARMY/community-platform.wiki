@@ -12,8 +12,8 @@ The bandwidth transfer consists of
 Tools in place to reduce bandwidth
 - locally cached database (only syncs with server when new info available)
 - server-compressed images (resizes all images to have max 1200px width ~ 50kb)
-- core platform pre-cache via service worker
-- on-the-fly image caching via service worker
+- core platform pre-cache via service worker (only downloaded on new release ~ monthly)
+- on-the-fly image caching via service worker (all images cached locally until manual purge)
 
 As a worst-case scenario, a new user visiting the site automatically lands on the howto page and downloads:
 ```
