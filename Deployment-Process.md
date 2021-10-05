@@ -1,3 +1,8 @@
+## Update 2021-10-04
+Now using cypress so diagram outdated (but still looks pretty at least)
+
+***
+
 When code is added to the repo there are various processes, most of which are automated, before appearing on the live site.
 
 See the image below for an overview
