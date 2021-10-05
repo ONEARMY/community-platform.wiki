@@ -1,3 +1,10 @@
+## NOTE - 2021-10-04
+The wiki content is slowly being updated and moved to the docs site: https://onearmy.github.io/community-platform/
+
+Content here may be out of date, so for specific feedback items feel free to reach out via slack or github
+
+***
+
 Welcome to the onearmy wiki. We are currently using this space to provide incoming contributors more of an overview of technology that has already been discussed, and support those looking to make positive contribution to the community.
 
 If there is something not mentioned here or that you strongly disagree with, feel free to raise an issue on github prefixed with `Tech Stack`, or in the slack `v4-website-dev` channel.
